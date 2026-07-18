@@ -1,0 +1,9 @@
+{
+  "tasks": [],
+  "settings": {
+    "cardBgColor": "#ffffff",
+    "padding": 16,
+    "titleFontSize": 16,
+    "descFontSize": 14
+  }
+}
